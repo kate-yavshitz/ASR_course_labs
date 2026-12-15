@@ -9,8 +9,13 @@
 
 На GPU удалось запустить только Gigaam. На CPU Nemotron отработал намного быстрее Whisper.
 
+## Общие метрики для английского языка
+model,model_id,model_revision,decoding,wer,cer,audio_seconds,inference_seconds,rtf,device,precision,status
+whisper,large-v3-turbo,default,"{""beam_size"": 5, ""language"": ""en""}",0.0518,0.0220,6387.90,17725.46,2.7748,cpu,float32,завершён
+nemotron,nvidia/nemotron-3.5-asr-streaming-0.6b,default,"{""mode"": ""offline"", ""target_lang"": ""en-US""}",0.1133,0.0631,6387.90,2468.92,0.3865,cpu,float32,завершён
+gigaam,ai-sage/GigaAM-v4,rnnt,"{""language"": ""en"", ""revision"": ""rnnt""}",0.0839,0.0481,6387.90,276.57,0.0433,cuda,float32,завершён
 
-## Русский (`ru_ru`) 
+## Общие метрики для русского языка
 model,model_id,model_revision,decoding,wer,cer,audio_seconds,inference_seconds,rtf,device,precision,status
 whisper,large-v3-turbo,default,"{""beam_size"": 5, ""language"": ""ru""}",0.0528,0.0145,8993.82,25096.13,2.7904,cpu,float32,завершён
 nemotron,nvidia/nemotron-3.5-asr-streaming-0.6b,default,"{""mode"": ""offline"", ""target_lang"": ""ru-RU""}",0.1378,0.0562,8993.82,3653.15,0.4062,cpu,float32,завершён
